@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Pobieracz MP4</title>
+<style>
+:root{color-scheme:light dark;--tlo:#fff;--txt:#17211c;--cichy:#5c6962;--linia:#dbe2de;--akcent:#1f7a4d;--naakc:#fff;--blad:#b3261e}
+@media(prefers-color-scheme:dark){:root{--tlo:#17201b;--txt:#e9f0ec;--cichy:#a0aea6;--linia:#33403a;--akcent:#63cc98;--naakc:#0c1a12;--blad:#ff9b92}}
+*{box-sizing:border-box}
+body{width:350px;margin:0;padding:16px;background:var(--tlo);color:var(--txt);font:14px/1.45 system-ui,sans-serif}
+h1{font-size:16px;margin:0 0 12px}
+label{display:block;font-size:12px;color:var(--cichy);margin-bottom:4px}
+input{width:100%;padding:9px 10px;border:1px solid var(--linia);border-radius:7px;background:transparent;color:inherit;font:inherit}
+button{padding:9px 13px;border:0;border-radius:7px;background:var(--akcent);color:var(--naakc);font:600 14px system-ui,sans-serif;cursor:pointer}
+button.drugi{background:transparent;color:var(--txt);border:1px solid var(--linia)}
+:focus-visible{outline:2px solid var(--akcent);outline-offset:2px}
+#lista{max-height:270px;overflow:auto;margin:12px 0}
+.film{padding:10px 0;border-top:1px solid var(--linia)}
+.adres{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rozmiar{font-size:12px;color:var(--cichy);margin-bottom:7px}
+.rzad{display:flex;gap:8px}.rzad>:first-child{flex:1;min-width:0}
+.pusto{padding:12px 0;color:var(--cichy);border-top:1px solid var(--linia)}
+#status{min-height:20px;margin-top:10px}#status.blad{color:var(--blad)}
+</style>
+</head>
+<body>
+<h1>Pobieracz MP4</h1>
+<label for="nazwa">Nazwa pliku</label>
+<input id="nazwa" type="text" spellcheck="false">
+<div id="lista"></div>
+<label for="link">Albo wklej link do filmu</label>
+<div class="rzad"><input id="link" type="url" placeholder="https://…/film.mp4"><button id="zlinku">Pobierz</button></div>
+<div id="status" role="status"></div>
+<script src="popup.js"></script>
+</body>
+</html>

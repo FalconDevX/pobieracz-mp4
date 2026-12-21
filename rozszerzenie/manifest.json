@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Pobieracz MP4",
+  "version": "1.0.0",
+  "description": "Wykrywa filmy MP4 na stronie i pobiera je jednym kliknięciem.",
+  "minimum_chrome_version": "111",
+  "permissions": ["webRequest", "downloads", "storage", "scripting", "tabs"],
+  "host_permissions": ["http://*/*", "https://*/*"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_popup": "popup.html", "default_title": "Pobieracz MP4", "default_icon": "ikona128.png" },
+  "icons": { "128": "ikona128.png" }
+}
